@@ -1,0 +1,13 @@
+# 원본 영상은 올리지 않음 (수업 안내: 키포인트 파일만 업로드)
+data/raw_videos/
+*.mp4
+
+# 이번 과제와 무관하거나 용량이 큰 것
+data/MNIST/
+UnityProject/
+Claude outputs/
+
+# 자동 생성 파일
+__pycache__/
+*.pyc
+.vscode/
